@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welcome to Edgey</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #060b14;
+      background-image: radial-gradient(ellipse 80% 60% at 50% 40%, #0d1e3a 0%, transparent 70%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #e2e8f0;
+      padding: 24px;
+    }
+
+    .card {
+      background: #0d1117;
+      border: 1px solid #1e2a3a;
+      border-radius: 16px;
+      padding: 56px 40px;
+      width: 100%;
+      max-width: 520px;
+      text-align: center;
+    }
+
+    .check {
+      font-size: 64px;
+      margin-bottom: 24px;
+      display: block;
+    }
+
+    h1 {
+      font-size: 26px;
+      font-weight: 700;
+      color: #f1f5f9;
+      margin-bottom: 14px;
+    }
+
+    .subtitle {
+      font-size: 15px;
+      color: #64748b;
+      line-height: 1.6;
+      margin-bottom: 36px;
+    }
+
+    .btn-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: transparent;
+      color: #5865F2;
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      border: 1px solid #5865F2;
+      border-radius: 40px;
+      padding: 10px 24px;
+      text-decoration: none;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    .btn-back:hover {
+      background: #5865F2;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <span class="check">✅</span>
+    <h1>You've joined Edgey!</h1>
+    <p class="subtitle">
+      Check your Discord DMs for a welcome message.<br />
+      See you in the server!
+    </p>
+    <a href="/" class="btn-back">← Back to home</a>
+  </div>
+</body>
+</html>
